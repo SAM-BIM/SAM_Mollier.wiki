@@ -1,6 +1,6 @@
 Welcome to the SAM_Mollier wiki!
 
-The SAM_Mollier GitHub repository offers a unique tool for creating and analyzing Mollier/Psychrometric charts. It integrates advanced calculation methods in the [Query](https://github.com/HoareLea/SAM_Mollier/tree/master/SAM_Mollier/SAM.Core.Mollier/Query) section for determining thermodynamic properties. The [Create](https://github.com/HoareLea/SAM_Mollier/tree/master/SAM_Mollier/SAM.Core.Mollier/Create) section highlights capabilities for simulating processes like cooling and heating, contributing significantly to HVAC system design and thermodynamics education. Utilizing a Grasshopper interface, it provides an intuitive and interactive experience for users.
+The SAM_Mollier GitHub repository offers a unique tool for creating and analyzing Mollier/Psychrometric charts. It integrates advanced calculation methods in the [Query](https://github.com/SAM-BIM/SAM_Mollier/tree/master/SAM_Mollier/SAM.Core.Mollier/Query) section for determining thermodynamic properties. The [Create](https://github.com/SAM-BIM/SAM_Mollier/tree/master/SAM_Mollier/SAM.Core.Mollier/Create) section highlights capabilities for simulating processes like cooling and heating, contributing significantly to HVAC system design and thermodynamics education. Utilizing a Grasshopper interface, it provides an intuitive and interactive experience for users.
 
 For detailed information on methods and processes, visit the SAM_Mollier GitHub repository's Query and Create sections.
 
